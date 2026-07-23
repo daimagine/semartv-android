@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#111111</color>
+    <color name="accent">#00FFAE</color>
+    <color name="channel_inactive">#88FFFFFF</color>
+</resources>
